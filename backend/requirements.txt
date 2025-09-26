@@ -1,0 +1,1 @@
+flask\nflask-restx\nflask-jwt-extended\nsqlalchemy\nflask-sqlalchemy\npasslib\npython-dotenv\nemail-validator\nitsdangerous\nbcrypt\nflask-cors

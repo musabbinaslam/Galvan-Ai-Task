@@ -1,0 +1,1 @@
+# Screenshots\n\nAdd images here before submission:\n- login.png (Login page)\n- register.png (Registration form)\n- verify_otp.png (OTP verification)\n- admin_dashboard.png (User management)\n\nTip: Ensure Super Admin actions are visible.
